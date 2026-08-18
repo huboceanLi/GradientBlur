@@ -1,0 +1,22 @@
+{
+  "name": "GradientBlur",
+  "version": "0.1.0",
+  "summary": "A short description of GradientBlur.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/OceanLi/GradientBlur",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "OceanLi": "li437277219@gmail.com"
+  },
+  "source": {
+    "git": "https://github.com/OceanLi/GradientBlur.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "10.0"
+  },
+  "source_files": "GradientBlur/Classes/**/*"
+}

@@ -1,0 +1,16 @@
+PODS:
+  - GradientBlur (0.1.0)
+
+DEPENDENCIES:
+  - GradientBlur (from `../`)
+
+EXTERNAL SOURCES:
+  GradientBlur:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  GradientBlur: fbb2e4d199aa8c2e6c9714990d5c8c95c1ff3466
+
+PODFILE CHECKSUM: 1e0f3717a6e214e464b65530501a8108f9c2923c
+
+COCOAPODS: 1.16.2

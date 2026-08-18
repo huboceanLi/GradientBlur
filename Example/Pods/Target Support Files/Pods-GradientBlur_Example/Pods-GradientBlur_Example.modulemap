@@ -1,0 +1,6 @@
+framework module Pods_GradientBlur_Example {
+  umbrella header "Pods-GradientBlur_Example-umbrella.h"
+
+  export *
+  module * { export * }
+}
